@@ -1,0 +1,6 @@
+{
+  "name": "EduLab — Educational Laboratory, SEMT",
+  "description": "School-level educational research, scholarship, and innovation group in the School of Engineering Mathematics and Technology at the University of Bristol.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
